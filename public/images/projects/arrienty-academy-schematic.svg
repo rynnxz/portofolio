@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#171716"/>
+  <rect x="24" y="24" width="1152" height="702" stroke="#77766F" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="1128" height="678" stroke="#B08A48" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- Structured Knowledge Graph & Folio Plates -->
+  <rect x="160" y="150" width="380" height="390" fill="#1F1F1D" stroke="#B08A48" stroke-width="2"/>
+  <line x1="200" y1="210" x2="480" y2="210" stroke="#E8E0D0" stroke-width="3"/>
+  <line x1="200" y1="250" x2="440" y2="250" stroke="#77766F" stroke-width="2"/>
+  <line x1="200" y1="285" x2="490" y2="285" stroke="#77766F" stroke-width="2"/>
+  <line x1="200" y1="320" x2="420" y2="320" stroke="#77766F" stroke-width="2"/>
+  <rect x="200" y="370" width="300" height="120" fill="#171716" stroke="#75452E" stroke-width="1.5"/>
+  <text x="224" y="420" fill="#B08A48" font-family="monospace" font-size="14">SANITY CONTENT LAKE</text>
+  <text x="224" y="450" fill="#E8E0D0" font-family="monospace" font-size="13">NEXT.JS APP ROUTER</text>
+
+  <g transform="translate(820, 345)">
+    <circle r="150" fill="#1F1F1D" stroke="#77766F" stroke-width="1.5"/>
+    <circle r="105" stroke="#B08A48" stroke-width="2"/>
+    <circle r="48" fill="#171716" stroke="#E8E0D0" stroke-width="1.5"/>
+  </g>
+  <line x1="540" y1="345" x2="670" y2="345" stroke="#B08A48" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="64" y="84" fill="#B08A48" font-family="monospace" font-size="15" letter-spacing="2">05 / ARRIENTY ACADEMY</text>
+  <text x="64" y="676" fill="#E8E0D0" font-family="serif" font-size="32" font-weight="bold">Arrienty Academy : Educational Content Initiative</text>
+  <text x="64" y="700" fill="#A8A69D" font-family="monospace" font-size="13">NEXT.JS + SANITY CMS // STRUCTURED KNOWLEDGE &amp; TECHNICAL WRITING</text>
+</svg>

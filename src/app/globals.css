@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+.dark {
+  --bg-primary-rgb: 23 23 22;
+  --bg-surface-rgb: 31 31 29;
+  --bg-plate-rgb: 38 37 34;
+  --text-primary-rgb: 232 224 208;
+  --text-secondary-rgb: 168 166 157;
+  --accent-primary-rgb: 176 138 72;
+  --bg-primary: #171716;
+  --bg-surface: #1F1F1D;
+  --bg-plate: #262522;
+  --text-primary: #E8E0D0;
+  --text-secondary: #A8A69D;
+  --accent-primary: #B08A48;
+  --accent-copper: #75452E;
+  --border-machined: #77766F;
+  --border-subtle: rgba(119, 118, 111, 0.38);
+  color-scheme: dark;
+}
+
+.light {
+  --bg-primary-rgb: 232 224 208;
+  --bg-surface-rgb: 223 213 195;
+  --bg-plate-rgb: 244 239 228;
+  --text-primary-rgb: 23 23 22;
+  --text-secondary-rgb: 74 73 68;
+  --accent-primary-rgb: 110 83 36;
+  --bg-primary: #E8E0D0;
+  --bg-surface: #DFD5C3;
+  --bg-plate: #F4EFE4;
+  --text-primary: #171716;
+  --text-secondary: #4A4944;
+  --accent-primary: #6E5324;
+  --accent-copper: #75452E;
+  --border-machined: #77766F;
+  --border-subtle: rgba(119, 118, 111, 0.48);
+  color-scheme: light;
+}
+
+/* Keep gold text WCAG AA (>= 4.9:1) in Light Mode while preserving dark text on solid gold hover buttons */
+.light .text-gold:not(.hover\:text-obsidian:hover),
+.light .hover\:text-gold:hover {
+  color: var(--accent-primary);
+}
+
+/* Keep background 3D mechanism subtle in Light Mode so dark ink maintains high WCAG contrast everywhere */
+.light .mechanical-3d-layer {
+  opacity: 0.14;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* R-39: Base-layer pointer and disabled cursor affordances */
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type='checkbox']:not(:disabled),
+  input[type='radio']:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  [role='tab']:not([aria-disabled='true']),
+  [role='switch']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+
+  :disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  /* R-32: High-contrast visible focus indicator (> 3:1 in both themes) */
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--accent-primary);
+  border-radius: 2px;
+}
+
+.machined-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

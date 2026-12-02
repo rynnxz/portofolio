@@ -1,0 +1,322 @@
+{
+  "profile_version": "2.0",
+  "last_updated": "2026-11-02",
+  "purpose": "Personal portfolio data for The Mechanical Mind. This file is the source of truth. Never invent missing information.",
+  "public_identity": {
+    "display_name": "Akbar Riansyah",
+    "display_name_confirmation_required": true,
+    "professional_title": "Developer & Creative Technology Explorer",
+    "tagline": "Building, exploring, and experimenting with technology.",
+    "short_bio": "A software development student and technology enthusiast interested in building useful digital products and exploring software, AI, IoT, and creative technology.",
+    "location": "Indonesia",
+    "education": {
+      "institution": "Politeknik Wilmar Bisnis Indonesia",
+      "program": "Teknologi Rekayasa Perangkat Lunak (TRPL)",
+      "current_semester": 3,
+      "status": "Student",
+      "publish_only_after_approval": true
+    }
+  },
+  "interests": [
+    "Software Development",
+    "Web Development",
+    "Artificial Intelligence",
+    "Internet of Things",
+    "Computer Vision",
+    "Creative Coding",
+    "3D Web Experiences",
+    "Pixel Art",
+    "Technology Experimentation"
+  ],
+  "technical_exposure": {
+    "web": [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Framer Motion",
+      "GSAP"
+    ],
+    "application_development": [
+      "Flutter",
+      "Dart"
+    ],
+    "backend_and_database": [
+      "Firebase",
+      "MongoDB",
+      "Sanity",
+      "MySQL"
+    ],
+    "ai_and_computer_vision": [
+      "YOLO",
+      "Ultralytics",
+      "Roboflow",
+      "TensorFlow Lite"
+    ],
+    "iot_and_hardware": [
+      "ESP32",
+      "ESP8266",
+      "IoT Sensors",
+      "Embedded Systems"
+    ],
+    "creative_technology": [
+      "Three.js",
+      "React Three Fiber",
+      "WebGL",
+      "Blender"
+    ],
+    "proficiency_note": "These technologies have been used, studied, or explored. Do not claim mastery or invent proficiency ratings."
+  },
+  "projects": [
+    {
+      "slug": "akura",
+      "name": "AKURA",
+      "status": "in_development",
+      "status_label": "In Development",
+      "categories": [
+        "Flutter",
+        "Point of Sale",
+        "Offline-first"
+      ],
+      "description": "An offline-first point-of-sale application concept for coffee shops, warkop, and small businesses (UMKM).",
+      "highlights": [
+        "Flutter-based application",
+        "Designed for small food and beverage businesses",
+        "Barcode scanning",
+        "Tablet-friendly interface",
+        "Manual QRIS payment workflow",
+        "Cloud backup and licensing concepts"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ],
+      "public_url": null,
+      "repository_url": null,
+      "cover_image": null,
+      "gallery": [],
+      "publishing_note": "Confirm the final product name and distinguish implemented features from planned features."
+    },
+    {
+      "slug": "tani-siaga",
+      "name": "TANI SIAGA",
+      "status": "research_and_development",
+      "status_label": "Research & Development",
+      "categories": [
+        "Artificial Intelligence",
+        "Computer Vision",
+        "Agriculture"
+      ],
+      "description": "A chili plant disease detection project using computer vision, focused on Capsicum annuum L.",
+      "highlights": [
+        "YOLO-based detection workflow",
+        "Roboflow dataset workflow",
+        "Ultralytics model training",
+        "TensorFlow Lite deployment exploration",
+        "Mobile-oriented detection experience"
+      ],
+      "technologies": [
+        "Python",
+        "YOLO",
+        "Ultralytics",
+        "Roboflow",
+        "TensorFlow Lite"
+      ],
+      "public_url": null,
+      "repository_url": null,
+      "cover_image": null,
+      "gallery": [],
+      "publishing_note": "Only publish validated metrics and confirmed supported disease classes."
+    },
+    {
+      "slug": "soilsense",
+      "name": "SoilSense",
+      "status": "concept_or_prototype",
+      "status_label": "Concept / Prototype",
+      "categories": [
+        "IoT",
+        "Agriculture",
+        "Embedded Systems"
+      ],
+      "description": "A smart soil analyzer concept combining sensors and IoT to observe soil conditions.",
+      "highlights": [
+        "ESP32 / ESP8266 exploration",
+        "Soil pH sensing",
+        "EC / TDS sensing",
+        "Soil moisture sensing",
+        "AI-assisted recommendations concept"
+      ],
+      "technologies": [
+        "ESP32",
+        "ESP8266",
+        "IoT Sensors"
+      ],
+      "public_url": null,
+      "repository_url": null,
+      "cover_image": null,
+      "gallery": [],
+      "publishing_note": "Clearly distinguish planned features from implemented prototype capabilities."
+    },
+    {
+      "slug": "arrienty-digital-kreatif",
+      "name": "Arrienty Digital Kreatif",
+      "status": "brand_or_initiative",
+      "status_label": "Brand / Initiative",
+      "categories": [
+        "Digital Products",
+        "Web Development",
+        "Creative Technology"
+      ],
+      "description": "A technology and digital creative brand associated with product and web development activities.",
+      "technologies": [
+        "Web Development"
+      ],
+      "public_url": null,
+      "repository_url": null,
+      "cover_image": null,
+      "gallery": []
+    },
+    {
+      "slug": "arrienty-academy",
+      "name": "Arrienty Academy",
+      "status": "content_initiative",
+      "status_label": "Content Initiative",
+      "categories": [
+        "Education",
+        "Web Development",
+        "Digital Content"
+      ],
+      "description": "A blog and educational content initiative focused on sharing knowledge.",
+      "technologies": [
+        "Next.js",
+        "Sanity"
+      ],
+      "public_url": null,
+      "repository_url": null,
+      "cover_image": null,
+      "gallery": []
+    }
+  ],
+  "personal_brand": {
+    "positioning": "A developer who enjoys learning, building practical products, and experimenting across software and emerging technologies.",
+    "personality": [
+      "Curious",
+      "Experimental",
+      "Practical",
+      "Creative",
+      "Builder-minded"
+    ],
+    "brand_tone": [
+      "Modern",
+      "Confident",
+      "Curious",
+      "Human",
+      "Not overly corporate"
+    ],
+    "languages": [
+      "id",
+      "en"
+    ],
+    "visual_direction": {
+      "concept_name": "The Mechanical Mind",
+      "creative_thesis": "A premium mechanical instrument transformed into a personal developer portfolio.",
+      "tagline": "Everything has a mechanism.",
+      "style": "Premium Analog Machinery / Mechanical Industrial",
+      "visual_motifs": [
+        "Antique Brass Gears",
+        "Rusty Iron",
+        "Brushed Steel",
+        "Oxidized Copper",
+        "Mechanical Watch Movements",
+        "Pistons",
+        "Bearings",
+        "Bolts",
+        "Vintage Engineering Diagrams",
+        "Machined Metal Plates",
+        "Precision Instrument Markings"
+      ],
+      "palette": {
+        "obsidian": "#171716",
+        "antique_gold": "#B08A48",
+        "rust_copper": "#75452E",
+        "iron_steel": "#77766F",
+        "warm_ivory": "#E8E0D0"
+      },
+      "motion_direction": "Scroll-driven 3D animation and scrollytelling. Mechanical components rotate, separate, assemble, and reveal content in sync with scroll position.",
+      "design_guardrails": [
+        "Avoid generic steampunk cliches.",
+        "Avoid excessive decorative gears.",
+        "Avoid cyberpunk neon aesthetics.",
+        "Keep the design premium, precise, cinematic, and readable.",
+        "The portfolio must remain usable without 3D."
+      ]
+    }
+  },
+  "cms_preferences": {
+    "type": "custom_admin_dashboard",
+    "backend": "Supabase",
+    "database": "PostgreSQL",
+    "authentication": "Supabase Auth",
+    "storage": "Supabase Storage",
+    "admin_route": "/admin",
+    "content_workflow": [
+      "draft",
+      "preview",
+      "published"
+    ],
+    "editable_content": [
+      "Profile",
+      "Homepage",
+      "Projects",
+      "Skills",
+      "Experiments",
+      "Experience",
+      "Education",
+      "Social Links",
+      "SEO Metadata",
+      "Site Settings",
+      "Navigation"
+    ]
+  },
+  "deployment": {
+    "platform": "Vercel",
+    "source_control": "GitHub",
+    "framework": "Next.js App Router",
+    "deployment_flow": "GitHub connected to Vercel with automatic deployments",
+    "environment_file": ".env.example"
+  },
+  "contact_and_social": {
+    "email": "akbarriansyah339@gmail.com",
+    "github": "https://github.com/rynnxz",
+    "linkedin": "https://www.linkedin.com/in/akbar-riansyah/",
+    "instagram": "@rynndev_"
+  },
+  "accuracy_and_privacy": {
+    "do_not_publish": [
+      "Date of birth or exact age",
+      "Health information",
+      "Financial information",
+      "Family and private living details",
+      "Private account identifiers",
+      "Passwords and credentials"
+    ],
+    "rules": [
+      "Never invent employment history, clients, awards, certifications, project URLs, metrics, or testimonials.",
+      "Clearly distinguish completed projects, prototypes, concepts, and work in progress.",
+      "Do not inflate skill levels.",
+      "Use null for missing information.",
+      "Hide empty public fields.",
+      "This JSON is initial seed data, not a replacement for the live CMS database."
+    ]
+  },
+  "needs_confirmation": [
+    "Preferred public display name",
+    "Professional title and final biography",
+    "Project status and implemented features",
+    "Project screenshots and live demos",
+    "GitHub and LinkedIn URLs",
+    "Public email address",
+    "Work experience and achievements",
+    "Whether to publish education information"
+  ]
+}

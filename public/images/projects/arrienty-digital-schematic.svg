@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#171716"/>
+  <rect x="24" y="24" width="1152" height="702" stroke="#77766F" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="1128" height="678" stroke="#B08A48" stroke-width="1" stroke-opacity="0.3"/>
+  <g transform="translate(600, 345)">
+    <circle r="190" stroke="#77766F" stroke-width="1" stroke-dasharray="6 6"/>
+    <circle r="145" fill="#1F1F1D" stroke="#B08A48" stroke-width="2"/>
+    <polygon points="0,-130 112,65 -112,65" stroke="#E8E0D0" stroke-width="2" fill="none"/>
+    <polygon points="0,130 112,-65 -112,-65" stroke="#B08A48" stroke-width="1.5" fill="none"/>
+    <circle r="42" fill="#171716" stroke="#75452E" stroke-width="2"/>
+    <circle r="10" fill="#B08A48"/>
+  </g>
+  <text x="64" y="84" fill="#B08A48" font-family="monospace" font-size="15" letter-spacing="2">04 / ARRIENTY DIGITAL KREATIF</text>
+  <text x="64" y="676" fill="#E8E0D0" font-family="serif" font-size="32" font-weight="bold">Arrienty Digital Kreatif : Creative Studio Initiative</text>
+  <text x="64" y="700" fill="#A8A69D" font-family="monospace" font-size="13">DIGITAL PRODUCTS + WEB DEVELOPMENT + CREATIVE TECHNOLOGY</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#171716"/>
+  <rect x="24" y="24" width="1152" height="702" stroke="#77766F" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="1128" height="678" stroke="#B08A48" stroke-width="1" stroke-opacity="0.3"/>
+  <g stroke="#77766F" stroke-opacity="0.15" stroke-width="1">
+    <line x1="200" y1="36" x2="200" y2="714"/>
+    <line x1="400" y1="36" x2="400" y2="714"/>
+    <line x1="600" y1="36" x2="600" y2="714"/>
+    <line x1="800" y1="36" x2="800" y2="714"/>
+    <line x1="1000" y1="36" x2="1000" y2="714"/>
+    <line x1="36" y1="187" x2="1164" y2="187"/>
+    <line x1="36" y1="375" x2="1164" y2="375"/>
+    <line x1="36" y1="562" x2="1164" y2="562"/>
+  </g>
+  <!-- Tablet POS Terminal Frame -->
+  <rect x="140" y="120" width="580" height="440" rx="8" fill="#1F1F1D" stroke="#B08A48" stroke-width="2"/>
+  <rect x="164" y="144" width="340" height="392" fill="#171716" stroke="#77766F" stroke-width="1"/>
+  <rect x="520" y="144" width="176" height="392" fill="#171716" stroke="#B08A48" stroke-width="1" stroke-opacity="0.7"/>
+  <!-- Menu Item Matrix -->
+  <g fill="#262522" stroke="#77766F" stroke-width="1">
+    <rect x="184" y="168" width="90" height="75"/>
+    <rect x="288" y="168" width="90" height="75"/>
+    <rect x="392" y="168" width="90" height="75"/>
+    <rect x="184" y="258" width="90" height="75"/>
+    <rect x="288" y="258" width="90" height="75"/>
+    <rect x="392" y="258" width="90" height="75"/>
+  </g>
+  <!-- Barcode Scanner Schematic -->
+  <g stroke="#B08A48" stroke-width="2">
+    <line x1="188" y1="380" x2="188" y2="450"/>
+    <line x1="198" y1="380" x2="198" y2="450" stroke-width="4"/>
+    <line x1="210" y1="380" x2="210" y2="450" stroke-width="1"/>
+    <line x1="220" y1="380" x2="220" y2="450" stroke-width="3"/>
+    <line x1="234" y1="380" x2="234" y2="450" stroke-width="2"/>
+    <line x1="246" y1="380" x2="246" y2="450" stroke-width="4"/>
+    <line x1="260" y1="380" x2="260" y2="450" stroke-width="1"/>
+    <line x1="272" y1="380" x2="272" y2="450" stroke-width="3"/>
+  </g>
+  <line x1="174" y1="415" x2="288" y2="415" stroke="#75452E" stroke-width="2"/>
+  <!-- QRIS Payment Node -->
+  <rect x="544" y="172" width="128" height="128" fill="#1F1F1D" stroke="#B08A48" stroke-width="1.5"/>
+  <rect x="558" y="186" width="28" height="28" stroke="#E8E0D0" stroke-width="2"/>
+  <rect x="630" y="186" width="28" height="28" stroke="#E8E0D0" stroke-width="2"/>
+  <rect x="558" y="258" width="28" height="28" stroke="#E8E0D0" stroke-width="2"/>
+  <rect x="596" y="224" width="24" height="24" fill="#B08A48"/>
+  <!-- Offline-First Storage Gear Mechanism -->
+  <g transform="translate(920, 340)">
+    <circle r="130" stroke="#77766F" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle r="96" fill="#1F1F1D" stroke="#B08A48" stroke-width="2.5"/>
+    <circle r="54" fill="#171716" stroke="#75452E" stroke-width="2"/>
+    <circle r="18" fill="#B08A48"/>
+    <line x1="-130" y1="0" x2="130" y2="0" stroke="#B08A48" stroke-opacity="0.4"/>
+    <line x1="0" y1="-130" x2="0" y2="130" stroke="#B08A48" stroke-opacity="0.4"/>
+  </g>
+  <path d="M720 340 L790 340" stroke="#B08A48" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="64" y="84" fill="#B08A48" font-family="monospace" font-size="15" letter-spacing="2">01 / AKURA POS SYSTEM</text>
+  <text x="64" y="676" fill="#E8E0D0" font-family="serif" font-size="32" font-weight="bold">AKURA : Offline-First UMKM Point of Sale</text>
+  <text x="64" y="700" fill="#A8A69D" font-family="monospace" font-size="13">FLUTTER + DART + FIREBASE SYNC // TABLET CASHIER &amp; QRIS WORKFLOW</text>
+</svg>
